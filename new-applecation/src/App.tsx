@@ -21,8 +21,10 @@ function App(){
    getUsers();
 
   },[]);
-  if(!listPost) return null;
-    {pen && (<div>plase a menutes...</div>)}
+    if(pen){
+      return(
+        <div><h1 style={{textAlign: "center", color: "green"}}>Just a minutes...</h1></div>
+      )}
   return (
   
     <div style={{
@@ -31,7 +33,7 @@ function App(){
       gridTemplateColumns: "repeat(2,1fr)",
       gap: "20px",
     }}>
-      {listPost.map((i:Post)=>(
+      {listPost?.map((i:Post)=>(
         <div key={i.id} style={{backgroundColor: "gray",
           padding: "14px",
           borderRadius: "10px"
